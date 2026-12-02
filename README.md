@@ -12,5 +12,9 @@ Atuei como Data Analyst na 123milhas, na área de Processos e Governança, cuida
 ## Ferramentas
 R (ggplot2, R Markdown, Quarto) · SQL (AWS Athena) · Power BI (DAX, Power Query) · Excel
 
+## Projetos
+
+- [**Skills de Excel para o Claude**](https://github.com/JuCamille/skills-excel-claude): 8 automações para limpeza de dados, formatação, validação e proteção de planilhas
+
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/juliacadias)
