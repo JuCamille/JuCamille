@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou a Júlia 👋
 
-<!--
-**JuCamille/JuCamille** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Estatística na UFMG, com início da graduação na UFOP, em Ouro Preto, onde vivi a experiência de república e me envolvi com a representação estudantil.
 
-Here are some ideas to get you started:
+Atuei como Data Analyst na 123milhas, na área de Processos e Governança, cuidando da apuração e da governança de indicadores de desempenho operacional: definição de métricas, diagnóstico de divergências nos dados e construção de painéis gerenciais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+- Diagnóstico de indicadores: rastrear um número da origem até o painel e encontrar onde ele se distorce
+- Governança de métricas: fichas técnicas, regras de cálculo e documentação
+- Relatórios e painéis gerenciais
+
+## Ferramentas
+R (ggplot2, R Markdown, Quarto) · SQL (AWS Athena) · Power BI (DAX, Power Query) · Excel
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/juliacadias)
